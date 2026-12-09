@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopkeeper Dashboard - Apna Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="dashboard-header">
+
+        <a href="index.html" class="home-link">
+            ← Home
+        </a>
+
+        <h1>Shopkeeper Dashboard</h1>
+
+        <button id="logoutBtn" type="button">
+            Logout
+        </button>
+
+    </header>
+
+    <main>
+
+        <h2>Welcome to Apna Shop</h2>
+
+        <h2>My Shops</h2>
+
+        <div id="myShops" class="shop-list">
+            Loading your shops...
+        </div>
+
+        <button id="addShopBtn" class="primary-button" type="button">
+            + Add Your Shop
+        </button>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="dashboard.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Your Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Add Your Shop</h1>
+
+    <form id="shopForm">
+
+        <input type="text" id="shopName" placeholder="Enter Shop Name" required>
+
+        <input type="text" id="address" placeholder="Enter Shop Address" required>
+
+        <input type="tel" id="phone" placeholder="Registered Mobile Number" readonly required>
+
+        <button type="submit">Save Shop</button>
+
+    </form>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="add-shop.js"></script>
+
+</body>
+
+</html>

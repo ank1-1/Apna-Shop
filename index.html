@@ -3,30 +3,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Apna Shop</title>
-
+    <title>Apna Shop - Customer Dashboard</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
+
+    <header class="site-header">
+
+        <div class="auth-links" id="authLinks">
+            <a href="signup.html">Register</a>
+            <a href="login.html">Login</a>
+        </div>
+
+        <div class="user-links" id="userLinks" style="display:none;">
+            <a href="dashboard.html" class="profile-link" title="Shopkeeper Dashboard">
+                <span class="profile-avatar">👤</span>
+                <span>Shopkeeper Dashboard</span>
+            </a>
+            <button id="logoutBtn" type="button">Logout</button>
+        </div>
+
         <h1>Apna Shop</h1>
         <p>Find everything in your nearby shops.</p>
+
     </header>
+
     <main>
-        <input type="text" placeholder="Search for products...">
-        <h2>Nearby shops</h2>
 
-        <div class="shop-list">
-            <div class="shop-card">
-                <h3>BUYZ HUB MEN'S wear </h3>
-                <p>Dardahi, High School</p>
-            </div>
-            </div>
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search shops..."
+            >
+            <button type="button" id="clearSearch">×</button>
+        </div>
 
-        <a href="#">Veiw all nearby shops →</a>
+        <h2>Nearby Shops</h2>
+
+        <div class="shop-list" id="shopList">
+            <p>Loading shops...</p>
+        </div>
+
     </main>
 
-<script>src="scrpt.js"</script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+
 </body>
 </html>
