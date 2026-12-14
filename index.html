@@ -1,11 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Apna Shop - Customer Dashboard</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="./manifest.json">
+
+    <meta name="theme-color" content="#008000">
+
+    <meta name="apple-mobile-web-app-capable" content="yes">
 </head>
+
 <body>
 
     <header class="site-header">
@@ -31,11 +38,7 @@
     <main>
 
         <div class="search-box">
-            <input
-                type="text"
-                id="searchInput"
-                placeholder="Search shops..."
-            >
+            <input type="text" id="searchInput" placeholder="Search shops...">
             <button type="button" id="clearSearch">×</button>
         </div>
 
@@ -49,6 +52,15 @@
 
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script src="script.js"></script>
-
+    <script>
+        if ("serviceWorker" in navigator) {
+            window.addEventListener("load", () => {
+                navigator.serviceWorker.register("./service-worker.js")
+                    .then(() => console.log("Service Worker Registered"))
+                    .catch(error => console.log("Service Worker Error:", error));
+            });
+        }
+    </script>
 </body>
+
 </html>
